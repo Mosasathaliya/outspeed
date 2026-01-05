@@ -7,7 +7,7 @@ readme = "README.md"
 packages = [{ include = "outspeed" }]
 
 [tool.poetry.dependencies] # main dependency group
-aiohttp = "^3.9.5"
+aiohttp = "^3.13.3"
 realtime-aioice = "^0.9.0"
 aiortc = "^1.8.0"
 click = "^8.1.7"
